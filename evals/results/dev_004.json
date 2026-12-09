@@ -1,0 +1,92 @@
+{
+  "dataset": "agent_dev_cases.json",
+  "model_id": "openai/gpt-6-luna",
+  "cases": [
+    {
+      "case_id": "dev-004",
+      "category": "multi_turn",
+      "customer_id": "customer-bob",
+      "as_of": "2026-12-08",
+      "turns": [
+        {
+          "user_message": "Did my order arrive?",
+          "elapsed_seconds": 4.6943000000028405,
+          "tool_trace": [],
+          "model_calls": [
+            {
+              "model_id": "openai/gpt-6-luna",
+              "token_usage": {
+                "input_tokens": 276,
+                "output_tokens": 33,
+                "total_tokens": 309,
+                "input_token_details": {
+                  "cache_read": 0,
+                  "cache_creation": 0
+                },
+                "output_token_details": {
+                  "reasoning": 12
+                }
+              }
+            }
+          ],
+          "answer": "Please send me your order ID, and I can check whether it arrived."
+        },
+        {
+          "user_message": "It's ABC-1002.",
+          "elapsed_seconds": 4.92521030001808,
+          "tool_trace": [
+            {
+              "event": "call",
+              "name": "lookup_order",
+              "args": {
+                "order_id": "ABC-1002"
+              },
+              "id": "call_2vhvoRO0iglsneeWQEY2bViN",
+              "type": "tool_call"
+            },
+            {
+              "event": "result",
+              "name": "lookup_order",
+              "tool_call_id": "call_2vhvoRO0iglsneeWQEY2bViN",
+              "content": "{\"order_id\": \"ABC-1002\", \"item_name\": \"Floor lamp\", \"status\": \"shipped\", \"delivered_on\": null, \"return_window\": \"not_started\"}",
+              "status": "success"
+            }
+          ],
+          "model_calls": [
+            {
+              "model_id": "openai/gpt-6-luna",
+              "token_usage": {
+                "input_tokens": 321,
+                "output_tokens": 22,
+                "total_tokens": 343,
+                "input_token_details": {
+                  "cache_read": 0,
+                  "cache_creation": 0
+                },
+                "output_token_details": {
+                  "reasoning": 0
+                }
+              }
+            },
+            {
+              "model_id": "openai/gpt-6-luna",
+              "token_usage": {
+                "input_tokens": 394,
+                "output_tokens": 105,
+                "total_tokens": 499,
+                "input_token_details": {
+                  "cache_read": 0,
+                  "cache_creation": 0
+                },
+                "output_token_details": {
+                  "reasoning": 63
+                }
+              }
+            }
+          ],
+          "answer": "Your floor lamp has shipped, but there’s no delivery date recorded, so I can’t confirm that it arrived. Check the tracking link in your shipping confirmation for the latest update."
+        }
+      ]
+    }
+  ]
+}

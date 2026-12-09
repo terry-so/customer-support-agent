@@ -1,4 +1,3 @@
-import os
 from pathlib import Path
 from uuid import uuid4
 
@@ -6,11 +5,11 @@ from langchain_community.document_loaders import PyPDFLoader
 from transformers import AutoTokenizer
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_openrouter import ChatOpenRouter
 from langchain_community.vectorstores import Chroma
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
+from langchain_core.tools import tool
 
 
 def format_docs(docs):
@@ -22,16 +21,13 @@ def format_docs(docs):
     return "\n\n".join(passages)
 
 
-def build_rag_chain(pdf_path: Path):
+def build_policy_retriever(pdf_path: Path):
     candidates = pdf_path.glob("*") if pdf_path.is_dir() else [pdf_path]
     pdf_files = sorted(
         path for path in candidates if path.is_file() and path.suffix.lower() == ".pdf"
     )
     if not pdf_files:
         raise FileNotFoundError(f"No PDF files found at {pdf_path}")
-
-    os.environ["LANGCHAIN_TRACING_V2"] = "true"
-    os.environ["LANGCHAIN_ENDPOINT"] = "https://api.smith.langchain.com"
 
     policy_docs = []
     for policy_file in pdf_files:
@@ -52,7 +48,22 @@ def build_rag_chain(pdf_path: Path):
         embedding=embd,
         collection_name=f"policies-{uuid4().hex}",
     )
-    retriever = vectorstore.as_retriever(search_kwargs={"k": 4})
+    return vectorstore.as_retriever(search_kwargs={"k": 4})
+
+
+def build_policy_search_tool(retriever):
+    @tool
+    def search_policies(query: str) -> str:
+        """Search customer support policies and return passages with PDF page citations."""
+        return format_docs(retriever.invoke(query))
+
+    return search_policies
+
+
+def build_rag_chain(pdf_path: Path):
+    from langchain_openrouter import ChatOpenRouter
+
+    policy_search = build_policy_search_tool(build_policy_retriever(pdf_path))
 
     template = """Answer the customer support question based only on the following policy excerpts:
 {context}
@@ -67,7 +78,7 @@ Question: {question}
     llm = ChatOpenRouter(model="openrouter/free", temperature=0)
 
     return (
-        {"context": retriever | format_docs, "question": RunnablePassthrough()}
+        {"context": policy_search, "question": RunnablePassthrough()}
         | prompt
         | llm
         | StrOutputParser()

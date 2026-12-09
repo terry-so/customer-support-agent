@@ -1,3 +1,14 @@
+chromadb
+google-genai>=3.8
 langchain-community
+langchain-core
+langchain-huggingface
+langchain-openrouter
+langchain-text-splitters
+langgraph
 pypdf
+pydantic>=2
+pytest
+sentence-transformers
+transformers
 ipykernel

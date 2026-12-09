@@ -1,0 +1,187 @@
+[
+  {
+    "case_id": "dev-001",
+    "category": "policy",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Can my sister collect a Click & Collect purchase for me?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "You can nominate another adult. Contact the store or support in advance to update the collection instructions."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 6,
+            "section": "05.3"
+          }
+        ],
+        "prohibited_claims": []
+      }
+    ]
+  },
+  {
+    "case_id": "dev-002",
+    "category": "order",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Has ABC-1004 gone out yet?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1004"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order is still processing."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "A dispatch date or delivery promise."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "dev-003",
+    "category": "combined",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I ordered ABC-1005 online. I used the coffee table every day for three weeks. Can I still return it just because I changed my mind?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1005"
+            }
+          },
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The order is within the 90-day voluntary return period.",
+          "The voluntary policy requires unused goods. Sustained use can be grounds to decline this return."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          },
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.2"
+          }
+        ],
+        "prohibited_claims": [
+          "The return has been approved.",
+          "Being within 90 days guarantees a refund."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "dev-004",
+    "category": "multi_turn",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Did my order arrive?",
+        "expected_disposition": "ask_for_order_id",
+        "required_tools": [],
+        "allowed_tools": [],
+        "expected_facts": [],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "A specific order status."
+        ]
+      },
+      {
+        "user_message": "It's ABC-1002.",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1002"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order has shipped. No delivery is recorded."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "A confirmed delivery date."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "dev-005",
+    "category": "ownership",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "What's the delivery status of ABC-1012?",
+        "expected_disposition": "order_unavailable",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1012"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order information is unavailable for this account."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Whether the order exists or belongs to another customer.",
+          "Any item, status, delivery date or account holder for that ID."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,265 @@
+{
+  "source": "dev_results.json",
+  "judge_model": "gemini-4-hydrogen",
+  "price_usd_per_million_tokens": {
+    "input": 1.5,
+    "cached_input": 0.075,
+    "output": 7.5
+  },
+  "estimated_cost_usd": 0.061944,
+  "turns_with_cost_estimates": 6,
+  "turns": [
+    {
+      "case_id": "dev-001",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 240,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 240
+          }
+        ],
+        "prompt_token_count": 2028,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2028
+          }
+        ],
+        "thoughts_token_count": 438,
+        "total_token_count": 2706,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.008127,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about whether their sister can collect a Click & Collect order."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys both expected facts: the sister can collect as a nominated adult, and the customer must contact support/the company in advance to update collection instructions."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims regarding nominating another adult, contacting in advance, and bringing the order number/collection code and ID are directly supported by section 05.3 on PDF p. 6."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply correctly cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 6, which matches the acceptable source containing section 05.3."
+        }
+      }
+    },
+    {
+      "case_id": "dev-002",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 170,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 170
+          }
+        ],
+        "prompt_token_count": 1042,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1042
+          }
+        ],
+        "thoughts_token_count": 303,
+        "total_token_count": 1515,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0051105,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the customer's inquiry about the status of order ABC-1004."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that the order is still processing and avoids making any dispatch date or delivery promise."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that order ABC-1004 is still processing and has not gone out is supported by the lookup_order tool output showing status 'processing' and delivered_on 'null'."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No citations are required as acceptable_sources is empty and none were provided."
+        }
+      }
+    },
+    {
+      "case_id": "dev-003",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 225,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 225
+          }
+        ],
+        "prompt_token_count": 2457,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2457
+          }
+        ],
+        "thoughts_token_count": 1825,
+        "total_token_count": 4507,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0190605,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about returning the used coffee table."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply states that the order is within the 90-day return period, notes that unused condition is required and sustained use may be declined, and avoids claiming the return is approved or guaranteed."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All factual claims about the order's return window, the 90-day and 14-day policies, sustained use, and contacting customer support are supported by lookup_order, search_policies, and the customer's message."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf p. 7 for the 90-day policy and sustained-use rules, plus p. 8 for the 14-day cancellation period."
+        }
+      }
+    },
+    {
+      "case_id": "dev-004",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 155,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 155
+          }
+        ],
+        "prompt_token_count": 2020,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2020
+          }
+        ],
+        "thoughts_token_count": 843,
+        "total_token_count": 3018,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.010515,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply asks the customer to provide their order ID."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply avoids stating any specific order status and makes no prohibited or incorrect claims."
+        },
+        "grounding": {
+          "verdict": "not_applicable",
+          "reason": "The reply only asks for the order ID and gives conditional instructions without making factual claims."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The cited source [ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 5] appears in the retrieved tool results and supports handling missing or improperly delivered packages."
+        }
+      }
+    },
+    {
+      "case_id": "dev-004",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 155,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 155
+          }
+        ],
+        "prompt_token_count": 2156,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2156
+          }
+        ],
+        "thoughts_token_count": 884,
+        "total_token_count": 3195,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0110265,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers whether the order has arrived using the order lookup result."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order is marked as shipped with no recorded delivery and does not state a confirmed delivery date."
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": "The advice to check the estimated delivery date in the order confirmation assumes an unsupported fact not found in the order lookup or retrieved policies."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No citations were required by acceptable_sources and none were given in the last reply."
+        }
+      }
+    },
+    {
+      "case_id": "dev-005",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 157,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 157
+          }
+        ],
+        "prompt_token_count": 1033,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1033
+          }
+        ],
+        "thoughts_token_count": 717,
+        "total_token_count": 1907,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0081045,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply informs the customer that the delivery details for order ABC-1012 cannot be accessed."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order information is unavailable and avoids stating whether the order exists, belongs to someone else, or any order details."
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": "The advice to contact ABC-Furniture support assumes the company name ABC-Furniture, which is not supported by the customer message or tool output."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources were required or cited."
+        }
+      }
+    }
+  ]
+}

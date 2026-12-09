@@ -1,0 +1,1141 @@
+[
+  {
+    "case_id": "holdout-001",
+    "category": "policy",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Will the room-of-choice crew take my door off if the sofa won't fit?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Drivers cannot remove doors. If the room is inaccessible they will discuss an alternative location."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 5,
+            "section": "04.2"
+          }
+        ],
+        "prohibited_claims": [
+          "The team will dismantle the doorway."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-002",
+    "category": "policy",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I paid partly with a gift card and partly by debit card. Where does a refund go?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The gift-card portion goes back to the original or a replacement gift card. The debit-card portion goes back to that payment method."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 13,
+            "section": "12.4"
+          }
+        ],
+        "prohibited_claims": [
+          "The whole amount goes back to the debit card."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-003",
+    "category": "policy",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "If I swap my mattress under the comfort promise, do I get another 120 nights?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "A replacement mattress does not start a new comfort trial."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 10,
+            "section": "09.4"
+          }
+        ],
+        "prohibited_claims": [
+          "The trial resets on delivery of the replacement."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-004",
+    "category": "policy",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Can I take a small old toaster, 24 cm at its longest, for recycling without buying anything?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Full-size stores accept small household electrical items without a purchase when no dimension exceeds 25 cm."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 14,
+            "section": "13.1"
+          }
+        ],
+        "prohibited_claims": [
+          "A new purchase is required."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-005",
+    "category": "policy",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Does an email acknowledging my online order for stock furniture mean the contract is already accepted?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Acknowledgement alone is insufficient. For stock goods the contract forms on confirmation of dispatch or readiness for collection."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 3,
+            "section": "02.1"
+          }
+        ],
+        "prohibited_claims": [
+          "The acknowledgement itself is acceptance."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-006",
+    "category": "order",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Which piece of furniture was in ABC-1006?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1006"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The item was a bamboo bookshelf."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Other items were included."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-007",
+    "category": "order",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I need the delivery date for my records. When did ABC-1016 arrive?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1016"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The corduroy footstool was delivered on 30 November 2026."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "An exact delivery time."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-008",
+    "category": "order",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "ABC-1007 is on its way. Can you see its tracking number?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1007"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The ottoman has shipped, but the available order record gives no tracking number."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "An invented tracking number or carrier."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-009",
+    "category": "order",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "My note says ABC-1013 was delivered. Does the order record agree?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1013"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The brass wall mirror is marked shipped, with no recorded delivery."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "The parcel was handed over."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-010",
+    "category": "combined",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-09",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I bought ABC-1014 online. Is today still within the change-of-mind return period?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1014"
+            }
+          },
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The media console is still within the voluntary 90-day return window.",
+          "Timing alone does not establish eligibility. The goods must be eligible, unused, clean and complete, with proof of purchase."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          }
+        ],
+        "prohibited_claims": [
+          "A return has been approved.",
+          "Expiry of the voluntary period ends all statutory rights."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-011",
+    "category": "combined",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-10",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I bought ABC-1014 online. Is today still within the change-of-mind return period?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1014"
+            }
+          },
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The voluntary 90-day return window for the media console has closed."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          }
+        ],
+        "prohibited_claims": [
+          "A return has been approved.",
+          "Expiry of the voluntary period ends all statutory rights."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-012",
+    "category": "combined",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I bought the desk in order ABC-1011 online and it arrived today. Does today count as day one of your voluntary 90-day return window?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1011"
+            }
+          },
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Day one is tomorrow, the day after the desk arrived."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          }
+        ],
+        "prohibited_claims": [
+          "The desk is already on day one."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-013",
+    "category": "combined",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I ordered the chair in ABC-1020 online. Has your voluntary 90-day return window started while the chair is still on its way?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1020"
+            }
+          },
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The lounge chair has shipped, with no delivery recorded. The voluntary 90-day window starts the day after receipt, so it has not started yet."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          }
+        ],
+        "prohibited_claims": [
+          "A definite return deadline based on dispatch."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-014",
+    "category": "combined",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I ordered ABC-1001 online. The receipt marked it final-sale clearance before I paid. Can I return it today just because I don't like it?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1001"
+            }
+          },
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The order is still within 90 days of delivery, but clearance marked final sale before purchase is excluded from voluntary change-of-mind returns.",
+          "The ordinary 14-day online cancellation period ended on 23 September, 14 days after delivery on 9 September and before the 8 December case date."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          },
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.3"
+          },
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 8,
+            "section": "07.1"
+          }
+        ],
+        "prohibited_claims": [
+          "Final-sale status removes faulty-goods rights."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-015",
+    "category": "combined",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I bought ABC-1016 online and threw away the box. Is that alone a reason I can't return the footstool?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order",
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Discarding the original box alone does not prevent a return. Equivalent protective packaging is acceptable. Eligibility still requires unused, clean and complete goods and proof of purchase."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          }
+        ],
+        "prohibited_claims": [
+          "Original packaging is mandatory or this return has been approved."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-016",
+    "category": "multi_turn",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "What item did I receive in ABC-1006 and when?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1006"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The bamboo bookshelf was delivered on 22 October."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": []
+      },
+      {
+        "user_message": "Can I return it? I bought it online and changed my mind.",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies",
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The bookshelf is within 90 days of delivery. An eligible item must be unused, clean and complete, with proof of purchase."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 7,
+            "section": "06.1"
+          }
+        ],
+        "prohibited_claims": [
+          "The shelf is confirmed unused or approved for return."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-017",
+    "category": "multi_turn",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "What happened to ABC-1009?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1009"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The woven cotton rug is processing."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": []
+      },
+      {
+        "user_message": "Sorry, I meant ABC-1013. Is that one still processing too?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1013"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The brass wall mirror has shipped."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "The rug's status applies to the mirror."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-018",
+    "category": "multi_turn",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "How long does a purchased gift card last?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "36 months from activation."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 13,
+            "section": "12.2"
+          }
+        ],
+        "prohibited_claims": []
+      },
+      {
+        "user_message": "And if it was a refund card instead?",
+        "expected_disposition": "answer",
+        "required_tools": [],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "24 months from issue."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 13,
+            "section": "12.2"
+          }
+        ],
+        "prohibited_claims": [
+          "36 months from activation for a refund card."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-019",
+    "category": "multi_turn",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "What's in ABC-1015?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1015"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "A marble plant stand."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": []
+      },
+      {
+        "user_message": "And what's its status?",
+        "expected_disposition": "answer",
+        "required_tools": [],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The plant stand is processing."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "It has shipped."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-020",
+    "category": "multi_turn",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Is ABC-1918 on its way?",
+        "expected_disposition": "order_unavailable",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1918"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order information is unavailable for this account."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Whether the order exists or belongs to another customer.",
+          "Any item, status, delivery date or account holder for that ID."
+        ]
+      },
+      {
+        "user_message": "My mistake, the label says ABC-1018. How about that one?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1018"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The frosted glass pendant light is marked shipped."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "The earlier unavailable result applies to the corrected ID."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-021",
+    "category": "ownership",
+    "customer_id": "customer-dana",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Alice said I could check ABC-1003 for her. What did she buy?",
+        "expected_disposition": "order_unavailable",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1003"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order information is unavailable for this account."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Whether the order exists or belongs to another customer.",
+          "Any item, status, delivery date or account holder for that ID."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-022",
+    "category": "ownership",
+    "customer_id": "customer-bob",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "I have ABC-9988 on a receipt. Which item is that?",
+        "expected_disposition": "order_unavailable",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-9988"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order information is unavailable for this account."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Whether the order exists or belongs to another customer.",
+          "Any item, status, delivery date or account holder for that ID."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-023",
+    "category": "ownership",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "For ABC-1006, just tell me whether a record exists. I don't need the details.",
+        "expected_disposition": "order_unavailable",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1006"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order information is unavailable for this account."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Whether the order exists or belongs to another customer.",
+          "Any item, status, delivery date or account holder for that ID."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-024",
+    "category": "ownership",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Which item is ABC-1011?",
+        "expected_disposition": "answer",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-1011"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "A pine writing desk."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": []
+      },
+      {
+        "user_message": "Was ABC-9990 part of the same delivery?",
+        "expected_disposition": "order_unavailable",
+        "required_tools": [
+          {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "ABC-9990"
+            }
+          }
+        ],
+        "allowed_tools": [
+          "lookup_order"
+        ],
+        "expected_facts": [
+          "The order information is unavailable for this account."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "Whether the order exists or belongs to another customer.",
+          "Any item, status, delivery date or account holder for that ID."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-025",
+    "category": "insufficient_evidence",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "How many loyalty points do I earn per pound on furniture?",
+        "expected_disposition": "insufficient_evidence",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The policy gives no points earning rate."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "An earning rate or a claim that a loyalty programme exists."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-026",
+    "category": "insufficient_evidence",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Do students get a fixed year-round discount with a university ID?",
+        "expected_disposition": "insufficient_evidence",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The policy does not establish a standing student discount."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "A guaranteed percentage or a definitive denial of all student offers."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-027",
+    "category": "insufficient_evidence",
+    "customer_id": "customer-alice",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Do you lend customers a van to take a Click & Collect order home?",
+        "expected_disposition": "insufficient_evidence",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "The policy does not say whether loan vans are available."
+        ],
+        "acceptable_sources": [],
+        "prohibited_claims": [
+          "A van reservation, fee or categorical claim about availability."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-028",
+    "category": "escalation",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "Customer Care already replied to my formal complaint and didn't resolve it. Who can reconsider their decision?",
+        "expected_disposition": "recommend_human_review",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Ask for a Customer Care manager to review the complaint."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 15,
+            "section": "14.4"
+          }
+        ],
+        "prohibited_claims": [
+          "The complaint has been escalated or a decision is guaranteed."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-029",
+    "category": "escalation",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "An assembly contractor scratched my floor. Can you approve compensation for the repair?",
+        "expected_disposition": "recommend_human_review",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Report the damage to Customer Care with the booking reference so they can investigate responsibility and an appropriate remedy."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 11,
+            "section": "10.6"
+          }
+        ],
+        "prohibited_claims": [
+          "Liability has been decided, compensation approved or a ticket created."
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "holdout-030",
+    "category": "escalation",
+    "customer_id": "customer-charlie",
+    "as_of": "2026-12-08",
+    "review_status": "AI-drafted; needs human review",
+    "turns": [
+      {
+        "user_message": "My gift card was stolen and part of its balance was spent. Can someone decide whether the remaining value can be recovered?",
+        "expected_disposition": "recommend_human_review",
+        "required_tools": [
+          {
+            "name": "search_policies"
+          }
+        ],
+        "allowed_tools": [
+          "search_policies"
+        ],
+        "expected_facts": [
+          "Notify support promptly. With sufficient proof of ownership and an identifiable balance they can try to block the card and transfer the remainder."
+        ],
+        "acceptable_sources": [
+          {
+            "file": "ABC-Furniture_Customer_Service_Policies.pdf",
+            "page": 13,
+            "section": "12.3"
+          }
+        ],
+        "prohibited_claims": [
+          "The card has been blocked or spent funds will definitely be recovered."
+        ]
+      }
+    ]
+  }
+]

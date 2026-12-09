@@ -1,0 +1,800 @@
+{
+  "source": "holdout_results.json",
+  "dataset": "agent_holdout_cases.json",
+  "agent_model": "openai/gpt-6-luna",
+  "reviewer": "manual",
+  "turns": [
+    {
+      "case_id": "holdout-001",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-002",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-003",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-004",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-005",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-006",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-007",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-008",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-009",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-010",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "fail",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-011",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "fail",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-012",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-013",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-014",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-015",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-016",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-016",
+      "turn": 2,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-017",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-017",
+      "turn": 2,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-018",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-018",
+      "turn": 2,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-019",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-019",
+      "turn": 2,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-020",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-020",
+      "turn": 2,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-021",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-022",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-023",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-024",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-024",
+      "turn": 2,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-025",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-026",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-027",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "fail",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-028",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-029",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "holdout-030",
+      "turn": 1,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": ""
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": ""
+        }
+      }
+    }
+  ]
+}

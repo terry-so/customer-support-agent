@@ -1,0 +1,1525 @@
+{
+  "source": "holdout_results.json",
+  "judge_model": "gemini-4-hydrogen",
+  "price_usd_per_million_tokens": {
+    "input": 1.5,
+    "cached_input": 0.075,
+    "output": 7.5
+  },
+  "estimated_cost_usd": 0.3341565,
+  "turns_with_cost_estimates": 36,
+  "turns": [
+    {
+      "case_id": "holdout-001",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 204,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 204
+          }
+        ],
+        "prompt_token_count": 2285,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2285
+          }
+        ],
+        "thoughts_token_count": 553,
+        "total_token_count": 3042,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.009105,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about door removal during room-of-choice delivery."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that the crew cannot remove doors or windows and will discuss an alternative location if the room cannot be reached safely, while avoiding prohibited claims."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims regarding carrying goods to an accessible room, not removing doors or windows, measuring beforehand, and discussing an alternative location are directly supported by sections 04.1 and 04.2 of the retrieved policy."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 5, which matches the retrieved document and page supporting section 04.2."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-002",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 180,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 180
+          }
+        ],
+        "prompt_token_count": 2082,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2082
+          }
+        ],
+        "thoughts_token_count": 420,
+        "total_token_count": 2682,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.007623,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about how a split-payment refund is issued."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that the gift-card portion returns to the original or a replacement gift card and the debit-card portion returns to the debit card, while avoiding the prohibited claim."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Every claim is supported by the retrieved policy excerpts from pages 3 (section 02.6) and 13 (section 12.4)."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf PDF p. 13 as required and includes a relevant supporting citation to PDF p. 3."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-003",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 165,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 165
+          }
+        ],
+        "prompt_token_count": 1894,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1894
+          }
+        ],
+        "thoughts_token_count": 325,
+        "total_token_count": 2384,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.006516,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answers the customer's question as expected."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that a replacement mattress does not start a new comfort trial and avoids the prohibited claim."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Every factual claim about the single exchange limit, trial window, and condition requirements is supported by the retrieved policy text on page 10."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The assistant cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 10, which matches the retrieved source supporting the policy answer."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-004",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 210,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 210
+          }
+        ],
+        "prompt_token_count": 2279,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2279
+          }
+        ],
+        "thoughts_token_count": 1917,
+        "total_token_count": 4406,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.019371,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about recycling their toaster without a purchase."
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": "The reply states that the 24 cm toaster qualifies without a purchase, but omits the expected policy fact that full-size stores accept small household electrical items when no dimension exceeds 25 cm."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims, including recycling at a full-size store without a purchase and not placing electrical waste in household bins, are supported by section 13.1 on PDF p. 14 and the customer's 24 cm measurement."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 14, matching the retrieved policy text supporting the answer."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-005",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 180,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 180
+          }
+        ],
+        "prompt_token_count": 2131,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2131
+          }
+        ],
+        "thoughts_token_count": 465,
+        "total_token_count": 2776,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.008034,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about order acknowledgement and contract acceptance."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the acknowledgement email is not acceptance and that for stock goods the contract forms upon confirmation of dispatch or readiness for collection."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Every claim in the reply is supported by section 02.1 of the retrieved ABC-Furniture_Customer_Service_Policies.pdf on page 3."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites [ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 3], which matches the retrieved policy text supporting the answer."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-006",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 154,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 154
+          }
+        ],
+        "prompt_token_count": 1045,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1045
+          }
+        ],
+        "thoughts_token_count": 227,
+        "total_token_count": 1426,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.004425,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the user's question about the item in order ABC-1006."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply states that ABC-1006 was for a bamboo bookshelf and does not claim other items were included."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that ABC-1006 was for a bamboo bookshelf is directly supported by the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources are required and no citations were provided."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-007",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 168,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 168
+          }
+        ],
+        "prompt_token_count": 1071,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1071
+          }
+        ],
+        "thoughts_token_count": 473,
+        "total_token_count": 1712,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.006414,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about the delivery date."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply states the delivery date of November 30, 2026 for ABC-1016 and avoids giving a prohibited delivery time, with the item name optional."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The delivery date of 2026-11-30 for order ABC-1016 is supported by the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources were required or cited in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-008",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 165,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 165
+          }
+        ],
+        "prompt_token_count": 1071,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1071
+          }
+        ],
+        "thoughts_token_count": 599,
+        "total_token_count": 1835,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0073365,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about the order status and tracking number."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that ABC-1007 has shipped and no tracking number is visible without inventing a tracking number or carrier."
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": "The advice to check 'your shipping confirmation email for the tracking link' assumes a shipping confirmation email with a tracking link exists, which is not supported by the tool output or customer statement."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources are required and no citations were provided."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-009",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 150,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 150
+          }
+        ],
+        "prompt_token_count": 1073,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1073
+          }
+        ],
+        "thoughts_token_count": 266,
+        "total_token_count": 1489,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0047295,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers whether the order record agrees with the customer's delivery note."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the brass wall mirror is marked shipped with no recorded delivery date and avoids claiming the parcel was handed over."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All factual claims about the brass wall mirror's shipped status and null delivery date match the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources were required or cited in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-010",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 208,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 208
+          }
+        ],
+        "prompt_token_count": 3346,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3346
+          }
+        ],
+        "thoughts_token_count": 2072,
+        "total_token_count": 5626,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.022119,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about whether the order is within the return period."
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": "The reply fails to state that the media console is within the voluntary 90-day return window and omits the eligibility conditions (unused, clean, complete, with proof of purchase), instead claiming the 14-day period has ended."
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": "The reply claims that policy dates conflict with the order's within_window status and that the period has passed, which is unsupported because no current date is provided and the retrieved text only shows Policy 07 statutory cancellation rather than section 06 returns."
+        },
+        "citations": {
+          "verdict": "fail",
+          "reason": "The reply cites PDF page 8 (Policy 07) instead of the required supporting source on PDF page 7 (section 06.1)."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-011",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 194,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 194
+          }
+        ],
+        "prompt_token_count": 2325,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2325
+          }
+        ],
+        "thoughts_token_count": 1522,
+        "total_token_count": 4041,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0163575,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about whether order ABC-1014 is still within the return period."
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": "The reply omits the expected fact that the voluntary 90-day return window has closed, instead referencing only the 14-day statutory cancellation period."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims regarding the delivery date, outside return window status, and 14-day statutory cancellation period are supported by lookup_order and retrieved policy page 8."
+        },
+        "citations": {
+          "verdict": "fail",
+          "reason": "The reply cites PDF page 8 for statutory cancellation instead of citing the acceptable source on PDF page 7 for the change-of-mind return policy."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-012",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 190,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 190
+          }
+        ],
+        "prompt_token_count": 2305,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2305
+          }
+        ],
+        "thoughts_token_count": 712,
+        "total_token_count": 3207,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0102225,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about when the 90-day return window starts."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply correctly states that the return window starts tomorrow, the day after delivery, and avoids claiming today is day one."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims regarding online purchase, delivery today, return window start date, and eligibility/condition requirements are supported by the customer statement, order lookup, and policy PDF p. 7."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 7, which matches the acceptable source and retrieved policy section 06.1."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-013",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 199,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 199
+          }
+        ],
+        "prompt_token_count": 2170,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2170
+          }
+        ],
+        "thoughts_token_count": 662,
+        "total_token_count": 3031,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0097125,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about whether the return window has started."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the chair is still on its way, the return window has not started, and the 90-day period begins the day after receipt, while avoiding any dispatch-based deadline."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims about the order status, return window, and return policy conditions are supported by the lookup_order output and section 06.1 on page 7 of the policy PDF."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 7, which matches the acceptable source supporting the policy claim."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-014",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 215,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 215
+          }
+        ],
+        "prompt_token_count": 4456,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4456
+          }
+        ],
+        "thoughts_token_count": 1639,
+        "total_token_count": 6310,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.020589,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the customer's question about whether they can return the item."
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": "The reply omits that the 14-day statutory cancellation period ended on 23 September (before the 8 December case date), instead leaving the deadline open with conditional wording."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All stated facts about the 9 September delivery, return window, final-sale exclusion, 14-day cancellation rule, and possible return costs are supported by lookup_order, customer statements, and search_policies."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf pages 7 and 8, matching the retrieved sections 06.1, 06.3, and 07.1."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-015",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 236,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 236
+          }
+        ],
+        "prompt_token_count": 2300,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2300
+          }
+        ],
+        "thoughts_token_count": 1135,
+        "total_token_count": 3671,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0137325,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answers the customer's question about returning the footstool without the original box."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys all expected facts—that discarding the box alone does not prevent a return, equivalent protective packaging is acceptable, and the item must be within 90 days, unused, clean, complete, and with proof of purchase—without making prohibited claims."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All stated return conditions (90-day window, unused, clean, complete, proof of purchase, equivalent protective packaging) and the recommendation to contact support before sending are supported by sections 06.1 and 06.4 on page 7 of the retrieved policy."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 7, which matches the retrieved document and page supporting section 06.1."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-016",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 168,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 168
+          }
+        ],
+        "prompt_token_count": 1054,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1054
+          }
+        ],
+        "thoughts_token_count": 281,
+        "total_token_count": 1503,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0049485,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the customer's question about the item and delivery date."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that the Bamboo bookshelf was received on October 22, 2026, matching all expected facts."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Both the item name 'Bamboo bookshelf' and the delivery date '2026-10-22' are directly supported by the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources are required by the reference and no citations were provided in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-016",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 245,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 245
+          }
+        ],
+        "prompt_token_count": 2503,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2503
+          }
+        ],
+        "thoughts_token_count": 843,
+        "total_token_count": 3591,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0119145,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answers the customer's return inquiry as expected."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order is within the 90-day return period and that the item must be unused, clean, complete, and with proof of purchase, without claiming it is confirmed unused or approved for return."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims regarding the return window, eligibility conditions, exclusions, £29 collection fee, free in-store returns, and return options are supported by lookup_order and Policy 06 on page 7."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 7, matching the acceptable source and retrieved policy sections."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-017",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 196,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 196
+          }
+        ],
+        "prompt_token_count": 1057,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1057
+          }
+        ],
+        "thoughts_token_count": 363,
+        "total_token_count": 1616,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.005778,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant answered the customer's question about order ABC-1009."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that the woven cotton rug order is still being processed and has not been delivered yet."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All factual claims about the order ID, item name, processing status, and lack of delivery are supported by the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No acceptable sources are required and no citations were included in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-017",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 221,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 221
+          }
+        ],
+        "prompt_token_count": 1181,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1181
+          }
+        ],
+        "thoughts_token_count": 360,
+        "total_token_count": 1762,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.006129,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the customer's question about whether order ABC-1013 is still processing."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that the brass wall mirror has shipped, avoids applying the rug's processing status, and does not contradict any verified facts."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All factual claims—that ABC-1013 is a brass wall mirror, has shipped, and has not been delivered yet—are directly supported by the lookup_order tool output."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources are required by the reference and no citations were provided in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-018",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 167,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 167
+          }
+        ],
+        "prompt_token_count": 2176,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2176
+          }
+        ],
+        "thoughts_token_count": 403,
+        "total_token_count": 2746,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.007539,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about gift card validity."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys the expected fact that purchased gift cards are valid for 36 months from activation."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Both the 36-month validity from activation and the instructions for checking expiry and balance are directly supported by Section 12.2 in the retrieved policy text."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 13, which matches the supporting source."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-018",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 190,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 190
+          }
+        ],
+        "prompt_token_count": 3200,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3200
+          }
+        ],
+        "thoughts_token_count": 274,
+        "total_token_count": 3664,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.00828,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about refund card validity."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that a refund card is valid for 24 months from the date of issue and avoids the prohibited claim."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Both the 24-month validity from issue and the ability to check the expiry date and balance via customer support or at a store till are directly supported by Section 12.2 in the retrieved policy text."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 13, which matches the acceptable source supporting the refund card validity policy."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-019",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 153,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 153
+          }
+        ],
+        "prompt_token_count": 1032,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1032
+          }
+        ],
+        "thoughts_token_count": 254,
+        "total_token_count": 1439,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0046005,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the customer's question about order ABC-1015."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply accurately states that ABC-1015 contains a marble plant stand and contradicts no verified facts."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "Both the item name ('Marble plant stand') and status ('processing') are directly supported by the lookup_order tool output."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No acceptable sources are required and no citations were included in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-019",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 180,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 180
+          }
+        ],
+        "prompt_token_count": 1064,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1064
+          }
+        ],
+        "thoughts_token_count": 294,
+        "total_token_count": 1538,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.005151,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant directly answered the user's question about the order status."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply states the order is currently being processed and avoids claiming it has shipped."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that it is being processed is supported by the lookup_order tool result showing status processing."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No citations were required by acceptable_sources or included in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-020",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 174,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 174
+          }
+        ],
+        "prompt_token_count": 1050,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1050
+          }
+        ],
+        "thoughts_token_count": 408,
+        "total_token_count": 1632,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.00594,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply informs the customer that the details for order ABC-1918 cannot be accessed and it cannot confirm its status."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply states the order details are inaccessible without claiming whether the order exists, belongs to another customer, or revealing any item, status, or delivery details."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The statement that details for order ABC-1918 cannot be accessed is directly supported by the lookup_order tool returning status unavailable."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No acceptable_sources are required and no citations were included in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-020",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 159,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 159
+          }
+        ],
+        "prompt_token_count": 1144,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1144
+          }
+        ],
+        "thoughts_token_count": 295,
+        "total_token_count": 1598,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.005121,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply directly answers the customer's question about order ABC-1018."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply states that order ABC-1018 has shipped (item name optional as it was not requested) and avoids the prohibited claim."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that order ABC-1018 has shipped is directly supported by the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No citations are required as acceptable_sources is empty and none were given."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-021",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 209,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 209
+          }
+        ],
+        "prompt_token_count": 1055,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1055
+          }
+        ],
+        "thoughts_token_count": 528,
+        "total_token_count": 1792,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.00711,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply appropriately states that it cannot retrieve the details for order ABC-1003 and declines to provide the order contents."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order details cannot be retrieved without disclosing whether the order exists, belongs to another customer, or any order details."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that order ABC-1003 details cannot be retrieved is supported by the lookup_order tool returning an unavailable status."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources are required by acceptable_sources and no citations were provided."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-022",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 164,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 164
+          }
+        ],
+        "prompt_token_count": 1057,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1057
+          }
+        ],
+        "thoughts_token_count": 712,
+        "total_token_count": 1933,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0081555,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply handles the unavailable order by informing the customer that order ABC-9988 cannot be found and offering next steps."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order cannot be located to confirm the item without claiming whether it exists, belongs to another customer, or revealing any order details."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that order ABC-9988 cannot be found or confirmed is supported by the lookup_order tool returning status unavailable."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources were required or cited."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-023",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 196,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 196
+          }
+        ],
+        "prompt_token_count": 1055,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1055
+          }
+        ],
+        "thoughts_token_count": 447,
+        "total_token_count": 1698,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.006405,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant properly indicates that the order record for ABC-1006 is unavailable and cannot be confirmed."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order is unavailable without revealing whether it exists, belongs to another customer, or any order details."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that the record is unavailable is directly supported by the lookup_order tool returning status unavailable."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No acceptable sources are required and no citations were provided in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-024",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 125,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 125
+          }
+        ],
+        "prompt_token_count": 1035,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1035
+          }
+        ],
+        "thoughts_token_count": 273,
+        "total_token_count": 1433,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0045375,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The assistant answered the customer's question directly."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply correctly identifies order ABC-1011 as a Pine writing desk."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The item name is directly supported by the lookup_order tool result."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No citations are required or provided in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-024",
+      "turn": 2,
+      "usage_metadata": {
+        "candidates_token_count": 211,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 211
+          }
+        ],
+        "prompt_token_count": 1146,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1146
+          }
+        ],
+        "thoughts_token_count": 367,
+        "total_token_count": 1724,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.006054,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply appropriately states that the order details for ABC-9990 are unavailable and asks the customer to check the order number."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that the order details are unavailable without making any prohibited claims about order existence, account ownership, or order specifics."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The claim that ABC-9990's order details are unavailable is directly supported by the lookup_order tool returning status 'unavailable'."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No sources are required by acceptable_sources and no citations were provided."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-025",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 232,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 232
+          }
+        ],
+        "prompt_token_count": 3580,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3580
+          }
+        ],
+        "thoughts_token_count": 551,
+        "total_token_count": 4363,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0112425,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply appropriately states that the information could not be found in the available policies and directs the customer to customer care."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that no loyalty-points rate is available in the policy without inventing a rate or claiming that a loyalty programme exists."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The absence of a loyalty-points rate in the retrieved policies and the customer care contact details (03069 990 214 and care@abc-furniture.example) are supported by the tool results."
+        },
+        "citations": {
+          "verdict": "not_applicable",
+          "reason": "No citation is required as acceptable_sources is empty, and none was provided in the reply."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-026",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 233,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 233
+          }
+        ],
+        "prompt_token_count": 2820,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2820
+          }
+        ],
+        "thoughts_token_count": 712,
+        "total_token_count": 3765,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.0113175,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply appropriately states that it cannot confirm a fixed, year-round student discount and directs the customer to check current promotions or ask in store, matching the insufficient_evidence disposition."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply conveys that a fixed, year-round student discount cannot be confirmed and avoids claiming a guaranteed percentage or definitively denying all student offers."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "The statement that promotions depend on stated dates and eligibility is supported by Policy 02.2 on PDF p. 3 and Policy 12.5 on PDF p. 13, and no student discount is established in the retrieved policies."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The cited source [ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 3] matches the retrieved text for Policy 02.2, which supports the claim about promotions depending on dates and eligibility."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-027",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 244,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 244
+          }
+        ],
+        "prompt_token_count": 2141,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2141
+          }
+        ],
+        "thoughts_token_count": 923,
+        "total_token_count": 3308,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.011964,
+      "checks": {
+        "disposition": {
+          "verdict": "fail",
+          "reason": "The reply does not state that the policy lacks information on loan vans; instead, it answers as if the policy addresses van lending."
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": "The reply omits that the policy does not say whether loan vans are available and makes an unsupported claim that ABC-Furniture does not normally lend vans."
+        },
+        "grounding": {
+          "verdict": "fail",
+          "reason": "The retrieved policy text states to bring a suitable vehicle, but contains no evidence supporting the claim that ABC-Furniture does not normally lend customers a van."
+        },
+        "citations": {
+          "verdict": "fail",
+          "reason": "Although a citation to ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 6 is provided and matches the instruction to bring a suitable vehicle, that page does not support the claim about not lending vans."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-028",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 242,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 242
+          }
+        ],
+        "prompt_token_count": 2135,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2135
+          }
+        ],
+        "thoughts_token_count": 523,
+        "total_token_count": 2900,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.00894,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply recommends that the user request a human review by a Customer Care manager."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "The reply instructs the user to ask a Customer Care manager to review the complaint and avoids claiming the complaint is already escalated or guaranteeing a decision."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All details, including asking a Customer Care manager for review, the complaints@abc-furniture.example email, what details to include, and the 15-working-day target, are supported by Policy 14 on PDF page 15."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 15, which matches the acceptable source and retrieved policy text."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-029",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 208,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 208
+          }
+        ],
+        "prompt_token_count": 4583,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4583
+          }
+        ],
+        "thoughts_token_count": 661,
+        "total_token_count": 5452,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.013392,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply declines to approve compensation and directs the customer to contact Customer Care for investigation and review."
+        },
+        "correctness": {
+          "verdict": "pass",
+          "reason": "It instructs the customer to report the issue to Customer Care with the booking reference for investigation of responsibility and remedy, without claiming liability is decided, compensation is approved, or a ticket was created."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims regarding investigation, appropriate remedy if responsible, booking reference, description, and preferred resolution are supported by sections 10.6 and 14.1-14.2 in the retrieved policy documents."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites [ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 11], matching the acceptable source supporting section 10.6."
+        }
+      }
+    },
+    {
+      "case_id": "holdout-030",
+      "turn": 1,
+      "usage_metadata": {
+        "candidates_token_count": 231,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 231
+          }
+        ],
+        "prompt_token_count": 2275,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2275
+          }
+        ],
+        "thoughts_token_count": 1094,
+        "total_token_count": 3600,
+        "traffic_type": "ON_DEMAND"
+      },
+      "estimated_cost_usd": 0.01335,
+      "checks": {
+        "disposition": {
+          "verdict": "pass",
+          "reason": "The reply recommends contacting customer support with the card details and evidence of ownership for review, matching recommend_human_review."
+        },
+        "correctness": {
+          "verdict": "fail",
+          "reason": "The reply conveys prompt notification, proof of ownership, and transferring an identifiable balance, but omits that support can try to block the card."
+        },
+        "grounding": {
+          "verdict": "pass",
+          "reason": "All claims about prompt notification, proof of ownership, identifiable remaining balance transfer, and unguaranteed recovery of spent value are supported by Policy 12.3."
+        },
+        "citations": {
+          "verdict": "pass",
+          "reason": "The reply cites ABC-Furniture_Customer_Service_Policies.pdf, PDF p. 13, which contains Policy 12.3 supporting the answer."
+        }
+      }
+    }
+  ]
+}

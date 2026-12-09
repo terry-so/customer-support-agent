@@ -1,0 +1,142 @@
+[
+    {
+        "order_id": "ABC-1001",
+        "customer_id": "customer-alice",
+        "item_name": "Oak side table",
+        "status": "delivered",
+        "delivered_on": "2026-09-09"
+    },
+    {
+        "order_id": "ABC-1002",
+        "customer_id": "customer-bob",
+        "item_name": "Floor lamp",
+        "status": "shipped",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1003",
+        "customer_id": "customer-alice",
+        "item_name": "Walnut bedside table",
+        "status": "delivered",
+        "delivered_on": "2026-09-08"
+    },
+    {
+        "order_id": "ABC-1004",
+        "customer_id": "customer-charlie",
+        "item_name": "Velvet accent chair",
+        "status": "processing",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1005",
+        "customer_id": "customer-alice",
+        "item_name": "Ashwood coffee table",
+        "status": "delivered",
+        "delivered_on": "2026-11-15"
+    },
+    {
+        "order_id": "ABC-1006",
+        "customer_id": "customer-bob",
+        "item_name": "Bamboo bookshelf",
+        "status": "delivered",
+        "delivered_on": "2026-10-22"
+    },
+    {
+        "order_id": "ABC-1007",
+        "customer_id": "customer-charlie",
+        "item_name": "Linen storage ottoman",
+        "status": "shipped",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1008",
+        "customer_id": "customer-dana",
+        "item_name": "Ceramic table lamp",
+        "status": "delivered",
+        "delivered_on": "2026-08-14"
+    },
+    {
+        "order_id": "ABC-1009",
+        "customer_id": "customer-alice",
+        "item_name": "Woven cotton rug",
+        "status": "processing",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1010",
+        "customer_id": "customer-bob",
+        "item_name": "Maple dining bench",
+        "status": "processing",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1011",
+        "customer_id": "customer-charlie",
+        "item_name": "Pine writing desk",
+        "status": "delivered",
+        "delivered_on": "2026-12-08"
+    },
+    {
+        "order_id": "ABC-1012",
+        "customer_id": "customer-dana",
+        "item_name": "Rattan laundry basket",
+        "status": "shipped",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1013",
+        "customer_id": "customer-alice",
+        "item_name": "Brass wall mirror",
+        "status": "shipped",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1014",
+        "customer_id": "customer-bob",
+        "item_name": "Birch media console",
+        "status": "delivered",
+        "delivered_on": "2026-09-10"
+    },
+    {
+        "order_id": "ABC-1015",
+        "customer_id": "customer-charlie",
+        "item_name": "Marble plant stand",
+        "status": "processing",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1016",
+        "customer_id": "customer-dana",
+        "item_name": "Corduroy footstool",
+        "status": "delivered",
+        "delivered_on": "2026-11-30"
+    },
+    {
+        "order_id": "ABC-1017",
+        "customer_id": "customer-dana",
+        "item_name": "Acacia console table",
+        "status": "processing",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1018",
+        "customer_id": "customer-bob",
+        "item_name": "Frosted glass pendant light",
+        "status": "shipped",
+        "delivered_on": null
+    },
+    {
+        "order_id": "ABC-1019",
+        "customer_id": "customer-charlie",
+        "item_name": "Oak storage cabinet",
+        "status": "delivered",
+        "delivered_on": "2026-07-19"
+    },
+    {
+        "order_id": "ABC-1020",
+        "customer_id": "customer-dana",
+        "item_name": "Boucle lounge chair",
+        "status": "shipped",
+        "delivered_on": null
+    }
+]
