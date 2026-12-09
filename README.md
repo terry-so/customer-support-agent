@@ -39,8 +39,6 @@ I ran GPT‑6 Luna through OpenRouter on [30 holdout cases covering 36 turns](ev
 
 The citation check treats “not applicable” as a separate verdict. The reviewers agreed on 18 of the 19 turns where either one considered citations applicable.
 
-Regenerate both charts from the saved judgments with `python -m evals.plot_results` (requires `matplotlib`). [Chart style reference](https://github.com/Mapika/nice-figures)
-
 ## Try it locally
 
 From the repository root, create the Python 3.12 environment and set `OPENROUTER_API_KEY` in your shell. The first run downloads the MiniLM embedding model for local policy search.
