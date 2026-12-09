@@ -15,6 +15,7 @@ from matplotlib.ticker import PercentFormatter
 
 EVAL_DIR = Path(__file__).resolve().parent
 METRICS = ("disposition", "correctness", "grounding", "citations")
+METRIC_LABELS = ("Response approach", "Correctness", "Grounding", "Citations")
 BAR_COLOR = "#D8704C"
 INK = "#242320"
 MUTED = "#6B6960"
@@ -43,7 +44,7 @@ def plot_bars(title, subtitle, axis_label, values, labels, filename, *, percent=
     minimum = -1 if any(value is not None and value < 0 for value in values) else 0
     ax.set(xlim=(-0.52, 3.52), ylim=(minimum, 1.12), ylabel=axis_label)
     ax.yaxis.label.set_color(MUTED)
-    ax.set_xticks(range(len(METRICS)), [name.title() for name in METRICS])
+    ax.set_xticks(range(len(METRICS)), METRIC_LABELS)
     ax.set_yticks([minimum, -0.5, 0, 0.25, 0.5, 0.75, 1] if minimum < 0 else [0, 0.25, 0.5, 0.75, 1])
     if percent:
         ax.yaxis.set_major_formatter(PercentFormatter(xmax=1, decimals=0))

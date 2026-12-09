@@ -24,15 +24,15 @@ I ran GPT‑6 Luna through OpenRouter on [30 holdout cases covering 36 turns](ev
 
 - **Tool use:** 35/36 turns and 29/30 cases passed under the original expectations. After reviewing the box-only return question, I made order lookup optional for that case. Rescoring the same traces under the revised expectations gave 36/36 turns and 30/30 cases.
 
-![Manual answer pass rates: disposition 33/36, correctness 33/36, grounding 31/36, citations 15/18 applicable](evals/figures/manual-pass-rates.png)
+![Manual answer pass rates: response approach 33/36, correctness 33/36, grounding 31/36, citations 15/18 applicable](evals/figures/manual-pass-rates.png)
 
 - **Manual and AI judge agreement:** **136/144 verdicts matched (94%)**. This measures agreement between reviewers on this dataset. [Manual review](evals/results/holdout_results_manual_judgments.json) · [AI judgments](evals/results/holdout_results_judgments.json)
 
-![Manual and Gemini agreement measured by Cohen’s kappa: disposition 0.478, correctness 0.625, grounding 0.721, citations 0.951](evals/figures/judge-agreement.png)
+![Manual and Gemini agreement measured by Cohen’s kappa: response approach 0.478, correctness 0.625, grounding 0.721, citations 0.951](evals/figures/judge-agreement.png)
 
 | Answer check | Exact agreement | Cohen’s κ |
 |---|---:|---:|
-| Disposition · chose the right response, such as answering or asking for an ID | 34/36 | 0.478 |
+| Response approach · answered, asked for clarification, acknowledged uncertainty, or referred to a person as expected | 34/36 | 0.478 |
 | Correctness · included the required facts and avoided prohibited claims | 33/36 | 0.625 |
 | Grounding · supported claims with the available evidence | 34/36 | 0.721 |
 | Citations · cited supporting policy passages when applicable | 35/36 | 0.951 |
