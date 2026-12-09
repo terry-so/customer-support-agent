@@ -23,7 +23,12 @@ Policy search gives the assistant relevant excerpts and page numbers, so you can
 I ran GPT‑6 Luna through OpenRouter on [30 holdout cases covering 36 turns](evals/agent_holdout_cases.json), including order corrections, return deadlines, ownership checks, and questions the policy does not cover. A Python scorer checked tool calls and arguments. I also reviewed the replies manually and compared my verdicts with Gemini 4 Hydrogen on Vertex AI. [Saved run](evals/results/holdout_results.json)
 
 - **Tool use:** 35/36 turns and 29/30 cases passed under the original expectations. After reviewing the box-only return question, I made order lookup optional for that case. Rescoring the same traces under the revised expectations gave 36/36 turns and 30/30 cases.
+
+![Manual answer pass rates: disposition 33/36, correctness 33/36, grounding 31/36, citations 15/18 applicable](evals/figures/manual-pass-rates.png)
+
 - **Manual and AI judge agreement:** **136/144 verdicts matched (94%)**. This measures agreement between reviewers on this dataset. [Manual review](evals/results/holdout_results_manual_judgments.json) · [AI judgments](evals/results/holdout_results_judgments.json)
+
+![Manual and Gemini agreement measured by Cohen’s kappa: disposition 0.478, correctness 0.625, grounding 0.721, citations 0.951](evals/figures/judge-agreement.png)
 
 | Answer check | Exact agreement | Cohen’s κ |
 |---|---:|---:|
@@ -33,6 +38,8 @@ I ran GPT‑6 Luna through OpenRouter on [30 holdout cases covering 36 turns](ev
 | Citations · cited supporting policy passages when applicable | 35/36 | 0.951 |
 
 The citation check treats “not applicable” as a separate verdict. The reviewers agreed on 18 of the 19 turns where either one considered citations applicable.
+
+Regenerate both charts from the saved judgments with `python -m evals.plot_results` (requires `matplotlib`). [Chart style reference](https://github.com/Mapika/nice-figures)
 
 ## Try it locally
 
