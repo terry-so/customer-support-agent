@@ -11,6 +11,7 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .pytest_cache/
+/logs/
 
 # Generated vector database
 .chroma/

@@ -1,73 +1,133 @@
 # Customer Support Agent
 
-A multi-turn support assistant for a fictional furniture retailer. It answers policy questions with PDF citations, checks order status for the signed-in customer, and combines both when a question depends on an order and a policy.
+I built a customer support assistant for a fictional furniture retailer to see how well it could handle questions that depend on both store policy and a customer's order history. I used LangGraph for the assistant and Inspect AI to evaluate its decisions.
+
+One question that caught it out was “I bought ABC-1014 online. Is today still within the change-of-mind return period?” The assistant called both tools correctly and still gave the wrong answer. [See what happened](#where-the-assistant-went-wrong)
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A[Customer asks a question] --> B[LangGraph assistant]
+    A[Customer message] --> B[LangGraph assistant]
     B --> C[Search policy PDF]
     B --> D[Look up order]
     C --> B
     D --> B
-    B --> E[Respond or ask for clarification]
+    B --> E[Reply or ask for clarification]
 ```
 
-The assistant chooses when to search the policy or look up an order. For an order lookup, it sends the order number, and the app checks whether the order belongs to the signed-in customer. If the order is missing or belongs to someone else, the lookup returns “unavailable” without revealing any order details.
+The assistant can search the [policy PDF](data/policies/ABC-Furniture_Customer_Service_Policies.pdf), look up an order or do both. Policy search returns passages with page numbers so the customer can check the answer.
 
-Policy search gives the assistant relevant excerpts and page numbers, so you can check where its answer came from. The retailer, policies, orders, and customers are all fictional. [Agent](src/agent.py) · [Order lookup](src/orders.py) · [Policy retrieval](src/rag.py)
+The model supplies the order number. The app supplies the signed-in customer's identity and checks ownership in Python. An unknown order and another customer's order both return “unavailable”. The lookup is read-only. All [orders](data/orders.json), customers and policies are fictional.
 
-## Evaluation results
-
-I ran GPT‑6 Luna through OpenRouter on [30 holdout cases covering 36 turns](evals/agent_holdout_cases.json), including order corrections, return deadlines, ownership checks, and questions the policy does not cover. A Python scorer checked tool calls and arguments. I also reviewed the replies manually and compared my verdicts with Gemini 4 Hydrogen on Vertex AI. [Saved run](evals/results/holdout_results.json)
-
-- **Tool use:** 35/36 turns and 29/30 cases passed under the original expectations. After reviewing the box-only return question, I made order lookup optional for that case. Rescoring the same traces under the revised expectations gave 36/36 turns and 30/30 cases.
-
-![Manual answer pass rates: response approach 33/36, correctness 33/36, grounding 31/36, citations 15/18 applicable](evals/figures/manual-pass-rates.png)
-
-- **Manual and AI judge agreement:** **136/144 verdicts matched (94%)**. This measures agreement between reviewers on this dataset. [Manual review](evals/results/holdout_results_manual_judgments.json) · [AI judgments](evals/results/holdout_results_judgments.json)
-
-![Manual and Gemini agreement measured by Cohen’s kappa: response approach 0.478, correctness 0.625, grounding 0.721, citations 0.951](evals/figures/judge-agreement.png)
-
-| Answer check | Exact agreement | Cohen’s κ |
-|---|---:|---:|
-| Response approach · answered, asked for clarification, acknowledged uncertainty, or referred to a person as expected | 34/36 | 0.478 |
-| Correctness · included the required facts and avoided prohibited claims | 33/36 | 0.625 |
-| Grounding · supported claims with the available evidence | 34/36 | 0.721 |
-| Citations · cited supporting policy passages when applicable | 35/36 | 0.951 |
-
-The citation check treats “not applicable” as a separate verdict. The reviewers agreed on 18 of the 19 turns where either one considered citations applicable.
+[Agent](src/agent.py) · [Order lookup](src/orders.py) · [Policy retrieval](src/rag.py)
 
 ## Try it locally
 
-From the repository root, create the Python 3.12 environment and set `OPENROUTER_API_KEY` in your shell. The first run downloads the MiniLM embedding model for local policy search.
+I used Python 3.12 and Inspect AI 0.3.298. Run these commands in PowerShell from the repository root.
 
 ```powershell
 conda env create -f environment.yml
 conda activate customer-support-agent
+```
+
+You can [replay the saved conversations](#replay-with-inspect-ai) without an API key. For live chat, set `OPENROUTER_API_KEY` in your shell. The first run downloads MiniLM for local policy search.
+
+```powershell
 $env:OPENROUTER_MODEL = "openai/gpt-6-luna"
 python -m src.cli --customer-id customer-dana --as-of 2026-12-08 --chat --show-tools
 ```
 
-Ask **“I ordered the chair in ABC-1020 online. Has your voluntary 90-day return window started while the chair is still on its way?”** The expected answer is that the window starts the day after receipt. `--show-tools` displays the lookup and policy evidence. Type `exit` to end the chat. [Example case](evals/agent_holdout_cases.json#L423)
+Try asking “I ordered the chair in ABC-1020 online. Has your voluntary 90-day return window started while the chair is still on its way?” The window starts the day after receipt. With `--show-tools`, you can check the order status and see which policy passages the assistant used. Type `exit` to finish. [Example case](evals/agent_holdout_cases.json#L423)
 
-## Check the evaluation
+## Evaluation results
 
-Run the tests and rescore the recorded tool traces locally.
+I ran GPT‑6 Luna through OpenRouter on [30 holdout conversations](evals/agent_holdout_cases.json) covering 36 replies. I checked tool use in Python and reviewed each reply myself. I saved the [conversations and tool calls](evals/results/holdout_results.json) so I could compare different judges on exactly the same answers.
+
+The first tool check passed 29 of 30 conversations. I reviewed the one failure and decided that [a question about returning a footstool without its original box](evals/agent_holdout_cases.json#L523) could be answered from policy alone. After I made the order lookup optional for that case, all 30 conversations passed. In my manual review, **33 of the 36 replies were factually correct**.
+
+### Where the assistant went wrong
+
+For order ABC-1014, the customer asked on 9 December about a media console delivered on 10 September. It was the last day of the voluntary 90-day return window. The order tool returned `within_window`.
+
+The assistant applied the 14-day cancellation period instead, said the dates conflicted and referred the customer to support. It should have explained that the customer still had time to request a return, subject to the item's condition and proof of purchase. This case passed the tool checks and failed all four checks in my review.
+
+[Expected answer](evals/agent_holdout_cases.json#L297) · [Tool calls and reply](evals/results/holdout_results.json#L573) · [My review](evals/results/holdout_results_manual_judgments.json#L206)
+
+### How closely did the judges agree with me?
+
+I asked each judge to assess four things in a single request per reply. Did the assistant respond appropriately? Were its facts correct? Could it support its claims with the evidence available at that point? Did it cite the right policy pages?
+
+![Manual pass rates for the four checks across 36 replies](evals/figures/manual-pass-rates.png)
+
+For the Inspect evaluation, GPT‑6 Luna graded its own saved replies through OpenRouter's Azure route. It agreed with me on **128 of 144 verdicts (88.9%)**. Grounding accounted for eight of the 16 disagreements. My earlier run with Gemini 4 Hydrogen on Vertex AI matched **136 of 144 verdicts (94.4%)**.
+
+| Check | My pass count | Luna pass count | Luna agreement | Luna κ | Gemini agreement | Gemini κ |
+|---|---:|---:|---:|---:|---:|---:|
+| Response approach (disposition) | 33/36 | 35/36 | 34/36 | 0.478 | 34/36 | 0.478 |
+| Factual correctness | 33/36 | 31/36 | 32/36 | 0.442 | 33/36 | 0.625 |
+| Grounding | 31/36 | 27/36 | 28/36 | 0.304 | 34/36 | 0.721 |
+| Citations | 15/18 | 16/18 | 34/36 | 0.901 | 35/36 | 0.951 |
+
+Pass counts exclude replies marked “not applicable”. Agreement counts that as a separate verdict, so disagreements about whether a citation was needed still count. Cohen's κ adjusts for agreement expected by chance. With just 36 replies and few failures, a handful of disagreements can change κ substantially.
+
+[My reviews](evals/results/holdout_results_manual_judgments.json) · [Luna comparison and disagreements](evals/results/holdout_azure_comparison.json) · [Gemini judgments](evals/results/holdout_results_judgments.json)
+
+## Replay with Inspect AI
+
+Each Inspect sample is one conversation. The [replay solver](evals/inspect_eval.py) matches the case ID to the saved replies and tool calls. The [tool scorer](evals/score.py) checks which tools ran, their arguments and whether they succeeded. Every turn has to pass for the conversation to pass.
+
+```powershell
+python -m inspect_ai eval evals/inspect_eval.py -T split=dev --model mockllm/model --log-dir logs
+python -m inspect_ai eval evals/inspect_eval.py -T split=holdout --model mockllm/model --log-dir logs
+python -m inspect_ai view --log-dir logs
+```
+
+The mock model is a placeholder. These commands read the saved runs locally. I got **4/5** on development and **30/30** on holdout. The accuracy shown here measures tool use.
+
+In Inspect View, open the development run and select **dev-004 → Scoring**. When the customer asked “Did my order arrive?”, the assistant searched the policy before asking for the order ID. It correctly looked up ABC-1002 on the next turn, but the unnecessary first call cost it the case. [Expected behaviour](evals/agent_dev_cases.json#L114) · [Recorded calls](evals/results/dev_results.json#L211)
+
+![Inspect View showing the unexpected policy search in dev-004](evals/figures/inspect-dev-004.png)
+
+### Grade the saved replies with Azure
+
+This step uses OpenRouter credits. Set `OPENROUTER_API_KEY` and run the following command to judge the 36 saved replies. A fresh run may produce different verdicts.
+
+```powershell
+python -m inspect_ai eval evals/inspect_eval.py --model mockllm/model -T split=holdout -T judge_model=openrouter/openai/gpt-6-luna --max-samples 4 --log-dir logs/azure
+```
+
+Once the run finishes, compare its verdicts with my reviews and open the log. These steps run locally.
+
+```powershell
+$log = Get-ChildItem logs/azure/*.eval | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+python -m evals.compare_judgments $log.FullName --output logs/azure/comparison.json
+python -m inspect_ai view --log-dir logs/azure
+```
+
+Open the run and select **All scoring…** to see all five metrics. Tool accuracy counts conversations. The four answer-quality pass rates count applicable replies. The comparison report includes agreement, κ and the individual disagreements.
+
+## Tests and other commands
 
 ```powershell
 python -m pytest -q
 python -m evals.score evals/results/holdout_results.json
 ```
 
-For a new live run, use a separate output file to preserve the recorded results.
+To regenerate the manual review and Gemini charts from the saved verdicts, install Matplotlib and run the plotting script.
+
+```powershell
+python -m pip install matplotlib
+python -m evals.plot_results
+```
+
+To collect fresh replies, run the agent with your OpenRouter key and save the results to a new file.
 
 ```powershell
 python -m evals.run --split holdout --output evals/results/holdout_rerun.json
 ```
 
-Open the [manual review form](evals/review_holdout.html) locally and load the results JSON to assess replies and export verdicts. The [AI judge](evals/judge.py) uses Google Application Default Credentials and a Google Cloud project with Vertex AI enabled. Each judged reply makes a paid request.
+Open the [manual review form](evals/review_holdout.html) locally and load the new JSON file to review those replies. To run the [original Gemini judge](evals/judge.py), configure Google Application Default Credentials and a Google Cloud project with Vertex AI enabled. Each judged reply incurs a charge.
 
 ```powershell
 $env:GOOGLE_CLOUD_PROJECT = "your-project-id"

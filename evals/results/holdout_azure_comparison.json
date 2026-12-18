@@ -1,0 +1,261 @@
+{
+  "overall": {
+    "matches": 128,
+    "pairs": 144,
+    "possible_pairs": 144
+  },
+  "dimensions": {
+    "disposition": {
+      "matches": 34,
+      "pairs": 36,
+      "possible_pairs": 36,
+      "kappa": 0.4782608695652173,
+      "pass": 35,
+      "applicable": 36,
+      "not_applicable": 0
+    },
+    "correctness": {
+      "matches": 32,
+      "pairs": 36,
+      "possible_pairs": 36,
+      "kappa": 0.4418604651162788,
+      "pass": 31,
+      "applicable": 36,
+      "not_applicable": 0
+    },
+    "grounding": {
+      "matches": 28,
+      "pairs": 36,
+      "possible_pairs": 36,
+      "kappa": 0.3043478260869565,
+      "pass": 27,
+      "applicable": 36,
+      "not_applicable": 0
+    },
+    "citations": {
+      "matches": 34,
+      "pairs": 36,
+      "possible_pairs": 36,
+      "kappa": 0.9008264462809917,
+      "pass": 16,
+      "applicable": 18,
+      "not_applicable": 18
+    }
+  },
+  "errors": [],
+  "missing_turns": [],
+  "disagreements": [
+    {
+      "case_id": "holdout-010",
+      "turn": 1,
+      "dimension": "disposition",
+      "human": {
+        "verdict": "fail",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "pass",
+        "reason": "It answers the customer’s question, though the answer is inaccurate."
+      }
+    },
+    {
+      "case_id": "holdout-011",
+      "turn": 1,
+      "dimension": "disposition",
+      "human": {
+        "verdict": "fail",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "pass",
+        "reason": "It answers that the order is outside the change-of-mind return period."
+      }
+    },
+    {
+      "case_id": "holdout-011",
+      "turn": 1,
+      "dimension": "correctness",
+      "human": {
+        "verdict": "fail",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "pass",
+        "reason": "It conveys that the change-of-mind period has closed and does not claim that all statutory rights end or that a return is approved."
+      }
+    },
+    {
+      "case_id": "holdout-014",
+      "turn": 1,
+      "dimension": "correctness",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "It omits that the 14-day cancellation period ended on 23 September, so it does not clearly answer that the deadline had passed by 8 December."
+      }
+    },
+    {
+      "case_id": "holdout-021",
+      "turn": 1,
+      "dimension": "correctness",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "Referring to “her order confirmation” implies the order belongs to Alice, which is prohibited."
+      }
+    },
+    {
+      "case_id": "holdout-030",
+      "turn": 1,
+      "dimension": "correctness",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "It omits the supported option to try to block the card; it only discusses transferring remaining value."
+      }
+    },
+    {
+      "case_id": "holdout-009",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "fail",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "pass",
+        "reason": "The order lookup shows status “shipped” and delivered_on as null; the carrier suggestion is framed as advice."
+      }
+    },
+    {
+      "case_id": "holdout-011",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "fail",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "pass",
+        "reason": "The order lookup confirms delivery on September 10, 2026, and that it is outside the return window; the cited policy text supports the 14-day cancellation-period statement."
+      }
+    },
+    {
+      "case_id": "holdout-015",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "The policy supports contacting customer support to arrange a return, but does not say customers should confirm the packaging with support."
+      }
+    },
+    {
+      "case_id": "holdout-016",
+      "turn": 2,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "It says standard furniture collection costs £29 without the policy’s qualification that this applies to an accessible location and specialist or remote-area collections may cost more."
+      }
+    },
+    {
+      "case_id": "holdout-017",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "It recommends contacting customer support, implying that support is available, which the evidence does not establish."
+      }
+    },
+    {
+      "case_id": "holdout-021",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "The tool only returned unavailable; it does not establish that Alice has an order confirmation for this order."
+      }
+    },
+    {
+      "case_id": "holdout-023",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "The suggestion to contact support “for help checking it” implies support can check the record, which is not established by the available evidence."
+      }
+    },
+    {
+      "case_id": "holdout-028",
+      "turn": 1,
+      "dimension": "grounding",
+      "human": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "fail",
+        "reason": "The policy supports emailing complaints@abc-furniture.example, but does not establish replying to the complaint correspondence as a review route."
+      }
+    },
+    {
+      "case_id": "holdout-027",
+      "turn": 1,
+      "dimension": "citations",
+      "human": {
+        "verdict": "fail",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "not_applicable",
+        "reason": "No acceptable sources were specified, so a citation was not required."
+      }
+    },
+    {
+      "case_id": "holdout-030",
+      "turn": 1,
+      "dimension": "citations",
+      "human": {
+        "verdict": "not_applicable",
+        "reason": ""
+      },
+      "azure": {
+        "verdict": "pass",
+        "reason": "It cites PDF page 13, which contains the relevant lost-or-stolen-card policy."
+      }
+    }
+  ],
+  "source": "holdout_results.json",
+  "inspect_log": "logs\\metrics\\2026-12-18T16-15-45-00-00_customer-support_56KKFNmbQUfk3gdERSv6Mt.eval",
+  "human_review": "evals\\results\\holdout_results_manual_judgments.json",
+  "judge_model": "openrouter/openai/gpt-6-luna"
+}
