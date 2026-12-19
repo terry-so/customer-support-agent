@@ -1,25 +1,14 @@
 # Customer Support Agent
 
-I drew this architecture diagram in Excalidraw to illustrate
-the agent's control flow, data flow and evaluation pipeline.
-
-[![Customer support agent architecture showing the LangGraph loop, policy search, order lookup and Inspect AI evaluation](overview.svg)](overview.svg)
-
 I built a customer support assistant for a fictional furniture retailer to see how well it could handle questions that depend on both store policy and a customer's order history. I used LangGraph for the assistant and Inspect AI to evaluate its decisions.
 
 One question that caught it out was “I bought ABC-1014 online. Is today still within the change-of-mind return period?” The assistant called both tools correctly and still gave the wrong answer. [See what happened](#where-the-assistant-went-wrong)
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Customer message] --> B[LangGraph assistant]
-    B --> C[Search policy PDF]
-    B --> D[Look up order]
-    C --> B
-    D --> B
-    B --> E[Reply or ask for clarification]
-```
+[![Customer support agent architecture showing the LangGraph loop, policy search, order lookup and Inspect AI evaluation](overview.svg)](overview.svg)
+
+*I drew this architecture diagram in Excalidraw to show how the agent chooses tools, how their results reach the model and how Inspect AI evaluates saved conversations.*
 
 The assistant can search the [policy PDF](data/policies/ABC-Furniture_Customer_Service_Policies.pdf), look up an order or do both. Policy search returns passages with page numbers so the customer can check the answer.
 
