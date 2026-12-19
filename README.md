@@ -1,6 +1,6 @@
 # Customer Support Agent
 
-I built a customer support assistant for a fictional furniture retailer to see how well it could handle questions that depend on both store policy and a customer's order history. I used LangGraph for the assistant and Inspect AI to evaluate its decisions.
+I built a customer support assistant for a fictional furniture retailer to see how well it could handle questions that depend on both store policy and a customer's order history. The assistant runs on LangGraph, and its decisions are evaluated with Inspect AI.
 
 One question that caught it out was “I bought ABC-1014 online. Is today still within the change-of-mind return period?” The assistant called both tools correctly and still gave the wrong answer. [See what happened](#where-the-assistant-went-wrong)
 
@@ -18,7 +18,7 @@ The model supplies the order number. The app supplies the signed-in customer's i
 
 ## Try it locally
 
-I used Python 3.12 and Inspect AI 0.3.298. Run these commands in PowerShell from the repository root.
+The project was tested with Python 3.12 and Inspect AI 0.3.298. Run these commands in PowerShell from the repository root.
 
 ```powershell
 conda env create -f environment.yml
@@ -36,7 +36,7 @@ Try asking “I ordered the chair in ABC-1020 online. Has your voluntary 90-day 
 
 ## Evaluation results
 
-I ran GPT‑6 Luna through OpenRouter on [30 holdout conversations](evals/agent_holdout_cases.json) covering 36 replies. I checked tool use in Python and reviewed each reply myself. I saved the [conversations and tool calls](evals/results/holdout_results.json) so I could compare different judges on exactly the same answers.
+GPT‑6 Luna generated 36 replies across [30 holdout conversations](evals/agent_holdout_cases.json) through OpenRouter. Tool use was checked in Python, and I reviewed each reply myself. The [conversations and tool calls](evals/results/holdout_results.json) were saved so each judge could assess the same answers.
 
 The first tool check passed 29 of 30 conversations. I reviewed the one failure and decided that [a question about returning a footstool without its original box](evals/agent_holdout_cases.json#L523) could be answered from policy alone. After I made the order lookup optional for that case, all 30 conversations passed. In my manual review, **33 of the 36 replies were factually correct**.
 
@@ -50,7 +50,7 @@ The assistant applied the 14-day cancellation period instead, said the dates con
 
 ### How closely did the judges agree with me?
 
-I asked each judge to assess four things in a single request per reply. Did the assistant respond appropriately? Were its facts correct? Could it support its claims with the evidence available at that point? Did it cite the right policy pages?
+Each judge was asked four questions in a single request per reply. Did the assistant respond appropriately? Were its facts correct? Could it support its claims with the evidence available at that point? Did it cite the right policy pages?
 
 ![Manual pass rates for the four checks across 36 replies](evals/figures/manual-pass-rates.png)
 
@@ -77,7 +77,7 @@ python -m inspect_ai eval evals/inspect_eval.py -T split=holdout --model mockllm
 python -m inspect_ai view --log-dir logs
 ```
 
-The mock model is a placeholder. These commands read the saved runs locally. I got **4/5** on development and **30/30** on holdout. The accuracy shown here measures tool use.
+The mock model is a placeholder. These commands read the saved runs locally. The assistant passed the tool checks in **4/5 development conversations** and **30/30 holdout conversations**.
 
 In Inspect View, open the development run and select **dev-004 → Scoring**. When the customer asked “Did my order arrive?”, the assistant searched the policy before asking for the order ID. It correctly looked up ABC-1002 on the next turn, but the unnecessary first call cost it the case. [Expected behaviour](evals/agent_dev_cases.json#L114) · [Recorded calls](evals/results/dev_results.json#L211)
 
