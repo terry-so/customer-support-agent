@@ -8,7 +8,7 @@ One question that caught it out was “I bought ABC-1014 online. Is today still 
 
 [![Customer support agent architecture showing the LangGraph loop, policy search, order lookup and Inspect AI evaluation](overview.svg)](overview.svg)
 
-*Architecture diagram drawn in Excalidraw to illustrate the agent's control flow, data flow and evaluation pipeline.*
+*Architecture diagram showing the agent's control flow, data flow and evaluation pipeline.*
 
 The assistant can search the [policy PDF](data/policies/ABC-Furniture_Customer_Service_Policies.pdf), look up an order or do both. Policy search returns passages with page numbers so the customer can check the answer.
 
