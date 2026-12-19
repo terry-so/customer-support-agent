@@ -1,5 +1,10 @@
 # Customer Support Agent
 
+I drew this architecture diagram in Excalidraw to illustrate
+the agent's control flow, data flow and evaluation pipeline.
+
+[![Customer support agent architecture showing the LangGraph loop, policy search, order lookup and Inspect AI evaluation](overview.svg)](overview.svg)
+
 I built a customer support assistant for a fictional furniture retailer to see how well it could handle questions that depend on both store policy and a customer's order history. I used LangGraph for the assistant and Inspect AI to evaluate its decisions.
 
 One question that caught it out was “I bought ABC-1014 online. Is today still within the change-of-mind return period?” The assistant called both tools correctly and still gave the wrong answer. [See what happened](#where-the-assistant-went-wrong)
